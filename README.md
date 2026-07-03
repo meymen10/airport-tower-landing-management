@@ -6,6 +6,13 @@ This project demonstrates how a priority queue can be applied to a real-world in
 
 ---
 
+## Streamlit App
+
+Access the app:
+https://airport-tower-landing-management.streamlit.app/
+
+---
+
 ## Project Overview
 
 The system simulates a single-runway airport control tower. Aircraft can be added to the landing queue randomly, manually, or through a planned scenario file. Each aircraft receives a priority score, and the aircraft with the highest priority is selected for landing.
